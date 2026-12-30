@@ -1,90 +1,59 @@
-<div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&text=Roy%20Para%20Olivera&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&animation=fadeIn&descSize=20&descAlign=50&descAlignY=50&theme=cobalt"  />
-</div>
-
 <div align="center">
 
-### Desarrollador de aplicaciones multiplataforma en formación · Gran Canaria 🇮🇨
+# Roy Para Olivera
 
-Estudio el ciclo superior de **DAM** (Desarrollo de Aplicaciones Multiplataforma) y me gusta construir cosas que uso de verdad: apps de escritorio, dashboards y webs.
+**Multiplatform application developer in training · Gran Canaria, Spain 🇮🇨**
 
+[Portfolio](https://roypara.com/en/) · [LinkedIn](https://www.linkedin.com/in/roy-para)
 
-🌐 **Portfolio:** [roypara.com](https://roypara.com) · 💼 [LinkedIn](https://www.linkedin.com/in/roy-para) · 🗣️ Español nativo · Inglés C1 (Cambridge)
+[![Rustyard crew: Deckhand](https://rustyard.store/crew/deckhand.svg)](https://github.com/rustyardorg/rustyard/pulls?q=is%3Apr+is%3Amerged+author%3Acrazyro6)
 
 </div>
 
----
+I'm studying a Higher Diploma in Multiplatform Application Development (DAM), and I build software around things I use myself: native Windows apps in Rust, live dashboards, and web interfaces that read real-world data.
 
-## 🚀 Proyectos destacados
+**Open to internships and junior developer roles**, in Gran Canaria or remote.
 
-| Proyecto | Qué es | Tecnologías |
+## Featured projects
+
+### [RL Match Pulse](https://github.com/crazyro6/rl-match-pulse)
+
+A free Windows app that puts your Rocket League match on your second screen: live score, every player's rank and your MMR, plus match history and an in-game overlay. Listed on [Rustyard](https://rustyard.store/apps/rl-match-pulse/).
+
+`Rust` `Tauri` `React`
+
+[Website and demo](https://roypara.com/en/pulse/) · [Latest release](https://github.com/crazyro6/rl-match-pulse/releases/latest) · [Source](https://github.com/crazyro6/rl-match-pulse)
+
+<a href="https://github.com/crazyro6/rl-match-pulse"><img src="https://raw.githubusercontent.com/crazyro6/rl-match-pulse/main/.github/capturas/partida.png" width="700" alt="RL Match Pulse during a 2v2 match, showing the score, each player's rank and stats, and the current session"></a>
+
+### [ADS-B Radar](https://github.com/crazyro6/Fronted-Feeder-FR24)
+
+A live 3D map of the aircraft picked up by my own antenna, a Raspberry Pi with an RTL-SDR receiver. Aircraft appear at their real altitude, with their trail, route, photo and flight data.
+
+`React` `MapLibre GL` `deck.gl` `Cloudflare Workers` `Raspberry Pi`
+
+[Live radar](https://roypara.com/radar/) · [Source](https://github.com/crazyro6/Fronted-Feeder-FR24)
+
+<a href="https://roypara.com/radar/"><img src="https://raw.githubusercontent.com/crazyro6/Fronted-Feeder-FR24/main/docs/mapa.png" width="700" alt="3D map of Gran Canaria with live aircraft at their real altitude and a list of nearby flights"></a>
+
+### More projects
+
+| Project | Description | Built with |
 | --- | --- | --- |
-| [**Rocket League Live Dashboard**](https://github.com/crazyro6/Rocket-League-Live-Dashboard) | Panel en vivo para Rocket League: marcador, MMR, historial de sesión y feed de eventos, leyendo la Stats API del juego. Se instala como PWA. | Node.js · JavaScript |
-| [**Frontend Feeder FR24**](https://github.com/crazyro6/Fronted-Feeder-FR24) | Interfaz moderna para un receptor ADS-B casero (Raspberry Pi + SDR) con fotos y datos de cada avión en tiempo real. | React (Vite) · CSS |
-| [**roypara.com**](https://github.com/crazyro6/roypara.com) | Mi portfolio, bilingüe (ES/EN) y con tema claro/oscuro. | Astro · CSS |
+| [**Criba**](https://github.com/crazyro6/criba) | Windows app for sorting through photos quickly: pick the keepers from a memory card with the keyboard, compare bursts, and copy them to a PC or NAS without ever touching the originals. | Rust · egui · wgpu |
+| [**roypara.com**](https://github.com/crazyro6/roypara.com) | My portfolio, in English and Spanish, with a live 3D radar on the home page. | Astro · TypeScript · Cloudflare Workers |
+| [**RL Match Pulse website**](https://github.com/crazyro6/rl-pulse-landing-page) | Download page for the app, with a demo that runs in the browser. | Astro · three.js · WebAssembly |
 
----
+## Tech stack
 
-## 🛠️ Stack
+| Area | Technologies |
+| --- | --- |
+| **Languages** | Rust · TypeScript · JavaScript · Java · Kotlin · Python · PHP · SQL |
+| **Front end** | React · Astro · Vite · Bootstrap · HTML · CSS |
+| **Desktop** | Tauri · egui |
+| **Back end and data** | Node.js · Laravel · PostgreSQL · MySQL · MongoDB |
+| **Tools and platforms** | Git · GitHub Actions · Cloudflare Workers · AWS · Raspberry Pi |
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="60" alt="java logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="60" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="60" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="60" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="60" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="60" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="60" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="60" alt="laravel logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="60" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="60" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="60" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="60" alt="mysql logo"  />
-</div>
+## Languages
 
-<br>
-
-**Lenguajes:** Java · Python · JavaScript · TypeScript · PHP · HTML · CSS
-**Frameworks y librerías:** React · Astro · Laravel · Bootstrap · Tauri
-**Bases de datos:** PostgreSQL · MySQL · MongoDB
-
----
-
-## 📈 Actividad
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=crazyro6&locale=en&mode=daily&theme=tokyonight&hide_border=false&border_radius=5&date_format=j%20M%5B%20Y%5D&order=3" height="150" alt="streak graph"  />
-</div>
-
-<br clear="both">
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=crazyro6&theme=neon&mode=light" /><img src="https://www.gitskins.com/api/section/projects?username=crazyro6&theme=neon" alt="crazyro6 featured projects" /></picture>
-</p>
-
----
-
-## 📫 Contacto
-
-<p align="center">
-  <picture><img src="https://www.gitskins.com/api/section/social?username=crazyro6&theme=neon&website=roypara.com&linkedin=linkedin.com/in/roy-para/" alt="crazyro6 social links" /></picture>
-</p>
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/roy-para" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-</div>
+Spanish (native) · English (C1, Cambridge) · German (B1, Goethe-Institut)
